@@ -37,13 +37,13 @@ class _CustomWordInputState extends State<CustomWordInput> {
             controller: _controller,
             textInputAction: TextInputAction.done,
             onSubmitted: (String _) => _submit(),
-            style: AppTypography.body.copyWith(color: AppColors.white),
+            style: AppTypography.body.copyWith(color: AppColors.ink),
             decoration: InputDecoration(
               hintText: 'Type a word or phrase',
               hintStyle: AppTypography.body
                   .copyWith(color: AppColors.secondary),
               filled: true,
-              fillColor: AppColors.surfaceDark,
+              fillColor: AppColors.surfaceCard,
               contentPadding: EdgeInsets.symmetric(
                 horizontal: getProportionateScreenWidth(16),
                 vertical: getProportionateScreenHeight(14),
@@ -51,12 +51,12 @@ class _CustomWordInputState extends State<CustomWordInput> {
               border: OutlineInputBorder(
                 borderRadius:
                     BorderRadius.circular(getProportionateScreenWidth(18)),
-                borderSide: const BorderSide(color: AppColors.blueSoft),
+                borderSide: const BorderSide(color: AppColors.violetSoft),
               ),
               enabledBorder: OutlineInputBorder(
                 borderRadius:
                     BorderRadius.circular(getProportionateScreenWidth(18)),
-                borderSide: const BorderSide(color: AppColors.blueSoft),
+                borderSide: const BorderSide(color: AppColors.violetSoft),
               ),
             ),
           ),
@@ -66,7 +66,7 @@ class _CustomWordInputState extends State<CustomWordInput> {
           type: MaterialType.transparency,
           child: Ink(
             decoration: BoxDecoration(
-              gradient: AppGradients.yellowButton,
+              gradient: AppGradients.violetButton,
               borderRadius:
                   BorderRadius.circular(getProportionateScreenWidth(18)),
             ),
@@ -82,7 +82,7 @@ class _CustomWordInputState extends State<CustomWordInput> {
                 child: Text(
                   'Add',
                   style: AppTypography.button.copyWith(
-                    color: AppColors.ink,
+                    color: AppColors.white,
                     fontSize: getProportionateScreenWidth(16),
                   ),
                 ),

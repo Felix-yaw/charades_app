@@ -19,14 +19,15 @@ class WordCardDisplay extends StatelessWidget {
         vertical: getProportionateScreenHeight(36),
       ),
       decoration: BoxDecoration(
-        color: const Color(0xFF1B1038),
+        color: AppColors.surface,
         borderRadius: BorderRadius.circular(getProportionateScreenWidth(32)),
-        border: Border.all(color: AppColors.blue, width: 2),
+        border: Border.all(color: AppColors.violet, width: 2),
         boxShadow: [
           BoxShadow(
-            color: AppColors.blue.withValues(alpha: 0.35),
+            color: AppColors.violet.withValues(alpha: 0.22),
             blurRadius: getProportionateScreenWidth(26),
             spreadRadius: 2,
+            offset: Offset(0, getProportionateScreenHeight(10)),
           ),
         ],
       ),
@@ -36,8 +37,9 @@ class WordCardDisplay extends StatelessWidget {
           Text(
             wordCard.category.label.toUpperCase(),
             style: AppTypography.label.copyWith(
-              color: AppColors.yellow,
+              color: AppColors.violet,
               fontSize: getProportionateScreenWidth(14),
+              letterSpacing: getProportionateScreenWidth(1.5),
             ),
           ),
           SizedBox(height: getProportionateScreenHeight(12)),
@@ -46,7 +48,7 @@ class WordCardDisplay extends StatelessWidget {
             child: Text(
               wordCard.text,
               textAlign: TextAlign.center,
-              style: AppTypography.display.copyWith(color: AppColors.white),
+              style: AppTypography.display.copyWith(color: AppColors.ink),
             ),
           ),
         ],

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/constants/gradients.dart';
-import '../../../core/utils/size_config.dart';
+import 'party_blobs.dart';
 
 class SoftBackground extends StatelessWidget {
   const SoftBackground({super.key, required this.child});
@@ -15,29 +15,10 @@ class SoftBackground extends StatelessWidget {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          Positioned(
-            top: getProportionateScreenHeight(-110),
-            right: getProportionateScreenWidth(-90),
-            child: Container(
-              width: getProportionateScreenWidth(300),
-              height: getProportionateScreenWidth(300),
-              decoration: const BoxDecoration(
-                shape: BoxShape.circle,
-                gradient: AppGradients.glowPurple,
-              ),
-            ),
-          ),
-          Positioned(
-            bottom: getProportionateScreenHeight(-130),
-            left: getProportionateScreenWidth(-100),
-            child: Container(
-              width: getProportionateScreenWidth(340),
-              height: getProportionateScreenWidth(340),
-              decoration: const BoxDecoration(
-                shape: BoxShape.circle,
-                gradient: AppGradients.glowBlue,
-              ),
-            ),
+          // The cream canvas gets the mockup's bean/peanut scatter behind
+          // the content; it is a single custom paint layer, zero layout cost.
+          Positioned.fill(
+            child: PartyBlobs(blobs: PartyBlobs.creamField()),
           ),
           child,
         ],

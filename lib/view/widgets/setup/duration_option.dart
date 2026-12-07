@@ -29,8 +29,8 @@ class DurationOption extends StatelessWidget {
         type: MaterialType.transparency,
         child: Ink(
           decoration: BoxDecoration(
-            gradient: isSelected ? AppGradients.yellowButton : null,
-            color: isSelected ? null : AppColors.surfaceDark,
+            gradient: isSelected ? AppGradients.violetButton : null,
+            color: isSelected ? null : AppColors.surfaceCard,
             borderRadius: borderRadius,
           ),
           child: InkWell(
@@ -48,7 +48,7 @@ class DurationOption extends StatelessWidget {
                   child: Text(
                     label,
                     style: AppTypography.title.copyWith(
-                      color: isSelected ? AppColors.ink : AppColors.white,
+                      color: isSelected ? Colors.white : AppColors.ink,
                     ),
                   ),
                 ),

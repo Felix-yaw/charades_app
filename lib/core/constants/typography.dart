@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'colors.dart';
 import '../utils/size_config.dart';
 
 class AppTypography {
@@ -10,7 +11,7 @@ class AppTypography {
   static TextStyle _style({
     required double size,
     required double weight,
-    Color color = Colors.white,
+    Color color = AppColors.ink,
     double height = 1.2,
   }) {
     return TextStyle(

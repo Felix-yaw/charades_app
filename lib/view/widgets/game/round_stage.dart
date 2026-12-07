@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import '../../../core/constants/animation.dart';
 import '../../../models/word_card.dart';
 import '../../../viewmodels/game_view_model.dart';
-import 'countdown_display.dart';
 import 'word_card_display.dart';
 
 class RoundStage extends StatelessWidget {
@@ -12,15 +11,11 @@ class RoundStage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Selector<GameViewModel, (GamePhase, WordCard?, int)>(
-      selector: (context, gameViewModel) => (
-        gameViewModel.phase,
-        gameViewModel.currentCard,
-        gameViewModel.countdownValue,
-      ),
-      builder: (context, stageState, child) {
-        final (GamePhase phase, WordCard? currentCard, int countdownValue) =
-            stageState;
+    // Countdown is a full violet take-over screen (CountdownScreen), so the
+    // stage only ever shows the live card.
+    return Selector<GameViewModel, WordCard?>(
+      selector: (context, gameViewModel) => gameViewModel.currentCard,
+      builder: (context, currentCard, child) {
         return AnimatedSwitcher(
           duration: AppDurations.medium,
           switchInCurve: AppCurves.easeOut,
@@ -36,17 +31,12 @@ class RoundStage extends StatelessWidget {
               ),
             );
           },
-          child: phase == GamePhase.countdown
-              ? CountdownDisplay(
-                  key: const ValueKey<String>('countdown'),
-                  countdownValue: countdownValue,
+          child: currentCard != null
+              ? WordCardDisplay(
+                  key: ValueKey<String>(currentCard.text),
+                  wordCard: currentCard,
                 )
-              : currentCard != null
-                  ? WordCardDisplay(
-                      key: ValueKey<String>(currentCard.text),
-                      wordCard: currentCard,
-                    )
-                  : const SizedBox.shrink(key: ValueKey<String>('empty')),
+              : const SizedBox.shrink(key: ValueKey<String>('empty')),
         );
       },
     );

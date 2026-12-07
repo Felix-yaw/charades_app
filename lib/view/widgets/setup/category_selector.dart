@@ -29,7 +29,7 @@ class CategorySelector extends StatelessWidget {
   static const Map<WordCategory, Color> _bubbleColors = {
     WordCategory.animals: AppColors.pinkSoft,
     WordCategory.movies: AppColors.purpleSoft,
-    WordCategory.actions: AppColors.blueSoft,
+    WordCategory.actions: AppColors.violetSoft,
     WordCategory.food: AppColors.yellowSoft,
     WordCategory.custom: AppColors.greenSoft,
   };

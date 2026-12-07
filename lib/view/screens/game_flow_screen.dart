@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../viewmodels/game_view_model.dart';
+import 'countdown_screen.dart';
 import 'game_screen.dart';
 import 'home_shell_screen.dart';
 import 'round_summary_screen.dart';
@@ -31,6 +32,7 @@ class _GameFlowScreenState extends State<GameFlowScreen> {
           case GamePhase.setup:
             return const HomeShellScreen();
           case GamePhase.countdown:
+            return const CountdownScreen();
           case GamePhase.playing:
             return const GameScreen();
           case GamePhase.roundOver:

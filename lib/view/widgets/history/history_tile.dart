@@ -24,10 +24,10 @@ class HistoryTile extends StatelessWidget {
         vertical: getProportionateScreenHeight(14),
       ),
       decoration: BoxDecoration(
-        color: AppColors.surfaceDark,
+        color: AppColors.surfaceCard,
         borderRadius:
             BorderRadius.circular(getProportionateScreenWidth(18)),
-        border: Border.all(color: AppColors.blueSoft),
+        border: Border.all(color: AppColors.violetSoft),
       ),
       child: Row(
         children: [
@@ -38,7 +38,7 @@ class HistoryTile extends StatelessWidget {
                 Text(
                   record.category.label,
                   style: AppTypography.title
-                      .copyWith(color: AppColors.white),
+                      .copyWith(color: AppColors.ink),
                 ),
                 SizedBox(height: getProportionateScreenHeight(2)),
                 Text(

@@ -7,7 +7,7 @@ class QuestionMark extends StatelessWidget {
   const QuestionMark({
     super.key,
     required this.fontSize,
-    this.color = AppColors.blue,
+    this.color = AppColors.violet,
   });
 
   final double fontSize;

@@ -22,7 +22,7 @@ class PackFilterRow extends StatelessWidget {
     null: AppColors.purpleSoft,
     WordCategory.animals: AppColors.pinkSoft,
     WordCategory.movies: AppColors.purpleSoft,
-    WordCategory.actions: AppColors.blueSoft,
+    WordCategory.actions: AppColors.violetSoft,
     WordCategory.food: AppColors.yellowSoft,
   };
 

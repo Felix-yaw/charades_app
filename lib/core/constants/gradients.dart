@@ -11,10 +11,16 @@ class AppGradients {
     colors: [AppColors.backgroundTop, AppColors.backgroundBottom],
   );
 
-  static const LinearGradient blueButton = LinearGradient(
+  static const LinearGradient violetButton = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFF5B8CF7), AppColors.blueDark],
+    colors: [Color(0xFFA78BFA), AppColors.violetDark],
+  );
+
+  static const LinearGradient violetDeep = LinearGradient(
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
+    colors: [Color(0xFF8B5CF6), Color(0xFF6D28D9)],
   );
 
   static const LinearGradient yellowButton = LinearGradient(
@@ -26,7 +32,7 @@ class AppGradients {
   static const LinearGradient greenButton = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFFA8DC63), AppColors.green],
+    colors: [Color(0xFF6EE7B7), AppColors.green],
   );
 
   static const LinearGradient purpleTile = LinearGradient(
@@ -38,7 +44,7 @@ class AppGradients {
   static const LinearGradient greenTile = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFFC6E765), Color(0xFFA5D64A)],
+    colors: [Color(0xFF86EFAC), Color(0xFF34D399)],
   );
 
   static const LinearGradient dailyChallenge = LinearGradient(
@@ -56,14 +62,14 @@ class AppGradients {
   static const LinearGradient reverseMode = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFF2DD4BF), Color(0xFF0D9488)],
-  );
-
-  static const RadialGradient glowBlue = RadialGradient(
-    colors: [Color(0x663D6FF2), Color(0x003D6FF2)],
+    colors: [Color(0xFFF472B6), Color(0xFFDB2777)],
   );
 
   static const RadialGradient glowPurple = RadialGradient(
-    colors: [Color(0x66C651E8), Color(0x00C651E8)],
+    colors: [Color(0x3D8B5CF6), Color(0x008B5CF6)],
+  );
+
+  static const RadialGradient glowBlue = RadialGradient(
+    colors: [Color(0x33F472B6), Color(0x00F472B6)],
   );
 }

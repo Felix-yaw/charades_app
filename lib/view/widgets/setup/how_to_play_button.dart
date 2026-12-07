@@ -52,7 +52,7 @@ class HowToPlayButton extends StatelessWidget {
                   onPressed: () => Navigator.of(dialogContext).pop(),
                   child: Text(
                     'Got it',
-                    style: AppTypography.title.copyWith(color: AppColors.blue),
+                    style: AppTypography.title.copyWith(color: AppColors.violet),
                   ),
                 ),
               ],
@@ -69,7 +69,7 @@ class HowToPlayButton extends StatelessWidget {
                 Icon(
                   Icons.help_outline_rounded,
                   size: getProportionateScreenWidth(18),
-                  color: AppColors.blue,
+                  color: AppColors.violet,
                 ),
                 SizedBox(width: getProportionateScreenWidth(6)),
                 Flexible(
@@ -78,7 +78,7 @@ class HowToPlayButton extends StatelessWidget {
                     child: Text(
                       'How to play?',
                       style: AppTypography.label.copyWith(
-                        color: AppColors.blue,
+                        color: AppColors.violet,
                         fontSize: getProportionateScreenWidth(13),
                       ),
                     ),

@@ -26,7 +26,7 @@ class SettingsButton extends StatelessWidget {
         icon: Icon(
           Icons.settings_rounded,
           size: getProportionateScreenWidth(24),
-          color: AppColors.blue,
+          color: AppColors.violet,
         ),
         onPressed: () => showSettingsSheet(context),
       ),

@@ -32,10 +32,10 @@ class FilterChipItem extends StatelessWidget {
         type: MaterialType.transparency,
         child: Ink(
           decoration: BoxDecoration(
-            color: isSelected ? AppColors.blueSoft : AppColors.surface,
+            color: isSelected ? AppColors.violetSoft : AppColors.surface,
             borderRadius: borderRadius,
             border: Border.all(
-              color: isSelected ? AppColors.blue : AppColors.surfaceSoft,
+              color: isSelected ? AppColors.violet : AppColors.surfaceSoft,
             ),
             boxShadow: [
               BoxShadow(

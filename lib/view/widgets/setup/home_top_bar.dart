@@ -32,7 +32,7 @@ class HomeTopBar extends StatelessWidget {
                   vertical: getProportionateScreenHeight(8),
                 ),
                 decoration: BoxDecoration(
-                  gradient: AppGradients.blueButton,
+                  gradient: AppGradients.violetButton,
                   borderRadius:
                       BorderRadius.circular(getProportionateScreenWidth(18)),
                 ),

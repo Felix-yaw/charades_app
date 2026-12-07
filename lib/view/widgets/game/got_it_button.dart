@@ -17,8 +17,8 @@ class GotItButton extends StatelessWidget {
         return GradientButton(
           label: 'Got it',
           icon: Icons.check_rounded,
-          gradient: AppGradients.yellowButton,
-          foregroundColor: AppColors.ink,
+          gradient: AppGradients.violetButton,
+          foregroundColor: AppColors.white,
           onPressed: isRoundActive
               ? () => context.read<GameViewModel>().markGuessed()
               : null,

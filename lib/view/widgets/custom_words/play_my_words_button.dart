@@ -19,8 +19,8 @@ class PlayMyWordsButton extends StatelessWidget {
         return GradientButton(
           label: 'Play My Words',
           icon: Icons.play_arrow_rounded,
-          gradient: AppGradients.yellowButton,
-          foregroundColor: AppColors.ink,
+          gradient: AppGradients.violetButton,
+          foregroundColor: AppColors.white,
           onPressed: () => context
               .read<GameViewModel>()
               .startRoundWithCategory(WordCategory.custom),

@@ -40,7 +40,7 @@ class SoftButton extends StatelessWidget {
             borderRadius: borderRadius,
             border: Border.all(
               color: isEnabled
-                  ? (borderColor ?? AppColors.blueSoft)
+                  ? (borderColor ?? AppColors.violetSoft)
                   : AppColors.surfaceSoft,
             ),
             boxShadow: isEnabled

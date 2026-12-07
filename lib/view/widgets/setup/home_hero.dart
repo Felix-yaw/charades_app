@@ -22,7 +22,7 @@ class HomeHero extends StatelessWidget {
           child: Text(
             'CHARADES',
             style: AppTypography.display.copyWith(
-              color: AppColors.white,
+              color: AppColors.ink,
               fontSize: getProportionateScreenWidth(44),
             ),
           ),
@@ -30,7 +30,7 @@ class HomeHero extends StatelessWidget {
         SizedBox(height: getProportionateScreenHeight(4)),
         Text(
           'Act · Guess · Laugh',
-          style: AppTypography.label.copyWith(color: AppColors.yellow),
+          style: AppTypography.label.copyWith(color: AppColors.violet),
         ),
       ],
     );

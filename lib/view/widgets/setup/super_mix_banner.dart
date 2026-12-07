@@ -24,7 +24,7 @@ class SuperMixBanner extends StatelessWidget {
         type: MaterialType.transparency,
         child: Ink(
           decoration: BoxDecoration(
-            gradient: AppGradients.blueButton,
+            gradient: AppGradients.violetButton,
             borderRadius: borderRadius,
             boxShadow: [
               BoxShadow(

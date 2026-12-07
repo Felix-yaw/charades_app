@@ -33,8 +33,8 @@ class CharadesApp extends StatelessWidget {
           useMaterial3: true,
           fontFamily: AppTypography.fontFamily,
           colorScheme: ColorScheme.fromSeed(
-            seedColor: AppColors.yellow,
-            brightness: Brightness.dark,
+            seedColor: AppColors.violet,
+            brightness: Brightness.light,
           ),
           scaffoldBackgroundColor: AppColors.backgroundTop,
         ),

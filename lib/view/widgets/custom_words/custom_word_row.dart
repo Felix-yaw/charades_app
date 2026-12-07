@@ -19,17 +19,17 @@ class CustomWordRow extends StatelessWidget {
         vertical: getProportionateScreenHeight(4),
       ),
       decoration: BoxDecoration(
-        color: AppColors.surfaceDark,
+        color: AppColors.surfaceCard,
         borderRadius:
             BorderRadius.circular(getProportionateScreenWidth(16)),
-        border: Border.all(color: AppColors.blueSoft),
+        border: Border.all(color: AppColors.violetSoft),
       ),
       child: Row(
         children: [
           Expanded(
             child: Text(
               word,
-              style: AppTypography.label.copyWith(color: AppColors.white),
+              style: AppTypography.label.copyWith(color: AppColors.ink),
             ),
           ),
           IconButton(

@@ -6,7 +6,7 @@ import '../../core/utils/size_config.dart';
 import '../widgets/common/section_title.dart';
 import '../widgets/setup/category_selector.dart';
 import '../widgets/setup/daily_challenge_card.dart';
-import '../widgets/setup/game_modes_grid.dart';
+import '../widgets/setup/game_mode_carousel.dart';
 import '../widgets/setup/home_hero.dart';
 import '../widgets/setup/how_to_play_button.dart';
 import '../widgets/setup/pack_filter_row.dart';
@@ -41,7 +41,7 @@ class PacksScreen extends StatelessWidget {
           SizedBox(height: getProportionateScreenHeight(24)),
           const SectionTitle('Game Modes'),
           SizedBox(height: getProportionateScreenHeight(14)),
-          const GameModesGrid(),
+          const GameModeCarousel(),
           SizedBox(height: getProportionateScreenHeight(24)),
           Row(
             children: [
@@ -49,7 +49,7 @@ class PacksScreen extends StatelessWidget {
                 child: Text(
                   'PICK A PACK',
                   style:
-                      AppTypography.heading.copyWith(color: AppColors.white),
+                      AppTypography.heading.copyWith(color: AppColors.ink),
                 ),
               ),
               Flexible(

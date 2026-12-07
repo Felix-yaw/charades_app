@@ -37,7 +37,7 @@ class SummaryScoreSection extends StatelessWidget {
               Text(
                 'Round over!',
                 textAlign: TextAlign.center,
-                style: AppTypography.display.copyWith(color: AppColors.white),
+                style: AppTypography.display.copyWith(color: AppColors.ink),
               ),
               SizedBox(height: getProportionateScreenHeight(16)),
               Container(

@@ -33,7 +33,7 @@ class SettingsSheet extends StatelessWidget {
           vertical: getProportionateScreenHeight(20),
         ),
         decoration: BoxDecoration(
-          color: AppColors.surfaceDark,
+          color: AppColors.surfaceCard,
           borderRadius: BorderRadius.vertical(
             top: Radius.circular(getProportionateScreenWidth(28)),
           ),
@@ -57,7 +57,7 @@ class SettingsSheet extends StatelessWidget {
               SizedBox(height: getProportionateScreenHeight(18)),
               Text(
                 'Settings',
-                style: AppTypography.heading.copyWith(color: AppColors.white),
+                style: AppTypography.heading.copyWith(color: AppColors.ink),
               ),
               SizedBox(height: getProportionateScreenHeight(20)),
               const DurationSelector(),

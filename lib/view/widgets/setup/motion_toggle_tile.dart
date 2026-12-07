@@ -21,7 +21,7 @@ class MotionToggleTile extends StatelessWidget {
             vertical: getProportionateScreenHeight(10),
           ),
           decoration: BoxDecoration(
-            color: AppColors.surfaceDark,
+            color: AppColors.surfaceCard,
             borderRadius:
                 BorderRadius.circular(getProportionateScreenWidth(20)),
           ),
@@ -49,7 +49,7 @@ class MotionToggleTile extends StatelessWidget {
                     Text(
                       'Tilt controls',
                       style:
-                          AppTypography.title.copyWith(color: AppColors.white),
+                          AppTypography.title.copyWith(color: AppColors.ink),
                     ),
                     SizedBox(height: getProportionateScreenHeight(2)),
                     Text(
@@ -65,7 +65,7 @@ class MotionToggleTile extends StatelessWidget {
               Switch(
                 value: motionControlsEnabled,
                 activeThumbColor: AppColors.white,
-                activeTrackColor: AppColors.yellow,
+                activeTrackColor: AppColors.violet,
                 inactiveThumbColor: AppColors.white,
                 inactiveTrackColor: AppColors.secondary,
                 onChanged: (bool enabled) => context
